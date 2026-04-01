@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:api.github.com)",
+      "WebSearch",
+      "WebFetch(domain:ivanleo.com)",
+      "WebFetch(domain:dev.to)",
+      "WebFetch(domain:claudelog.com)",
+      "WebFetch(domain:developerlife.com)",
+      "WebFetch(domain:www.freecodecamp.org)",
+      "WebFetch(domain:mobbin.com)",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:support.claude.com)",
+      "Bash(npm list:*)"
+    ]
+  }
+}
